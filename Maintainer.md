@@ -5,7 +5,7 @@
 1. Check `setup.py` for anything that needs to be updated.  Overview:
     https://packaging.python.org/distributing/#configuring-your-project
 
-1. Tag `master` branch with release version and push changes and tags to repo
+1. Tag `master` branch with release version (`git tag v#.#.#`) and push changes and tags to repo (`git push --tags`)
 
 1. Remove the `dist` subdirectory if it exists
 
