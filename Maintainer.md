@@ -1,4 +1,4 @@
-# Updating the rover package on PyPI
+# Release procedure & updating the rover package on PyPI
 
 1. Bump last value in version at `setup.py`
 
