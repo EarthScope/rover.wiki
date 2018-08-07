@@ -1,13 +1,10 @@
 # Release procedure & updating the rover package on PyPI
 
-1. Bump last value in version at `setup.py`
+1. In development environment run `./dev/new-version.sh #.#.#` to build new Python2-3 installable code.
 
-1. Check `setup.py` for anything that needs to be updated.  Overview:
-    https://packaging.python.org/distributing/#configuring-your-project
+1. If not done in previous script, tag `master` branch with release version (`git tag v#.#.#`) and push changes and tags to repo (`git push --tags`)
 
-1. Tag `master` branch with release version (`git tag v#.#.#`) and push changes and tags to repo (`git push --tags`)
-
-1. Remove the `dist` subdirectory if it exists
+1. Change to rover23 directory, `cd ../rover23`
 
 1. Rebuild the source distribution by issuing:
 
