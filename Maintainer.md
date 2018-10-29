@@ -2,7 +2,7 @@
 
 1. In development environment run `./dev/new-version.sh #.#.#` to build new Python2-3 installable code.
 
-1. If not done in previous script, tag `master` branch with release version (`git tag v#.#.#`) and push changes and tags to repo (`git push --tags`)
+1. If no problems, push changes and tags and update version for master as instructed by script.
 
 1. Change to rover23 directory, `cd ../rover23`
 
