@@ -16,4 +16,4 @@ Rover follows the [Semantic Versioning](https://semver.org/) schema: https://sem
 
 ## Cutting releases:
 
-Once a release stage is agreed upon, but a new release according to the [Development](Development) steps.
+Once a release stage is agreed upon, but a new release according to the steps on the [Maintainer](Maintainer) page.
