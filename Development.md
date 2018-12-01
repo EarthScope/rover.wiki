@@ -10,9 +10,9 @@ Rover follows the [Semantic Versioning](https://semver.org/) schema: https://sem
 
 ## The development cycle is as follows:
 
-* Changes are created in a pull request against master, or an older major release branch.
-* Changes are reviewed by another committer, with explicit approval noted in the PR comments.
-* The PR is merged by any committer.  Usually with all commits squashed, with a concise message.
+* Changes are created in a branch (for committers) or a pull request (for external contributors) against master, or an older major release branch.
+* Changes are reviewed by a committer, with explicit approval noted in the PR comments.
+* The PR is merged by any committer.  Usually with all commits squashed and a concise message.
 
 ## Cutting releases:
 
