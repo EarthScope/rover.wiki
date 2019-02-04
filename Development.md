@@ -12,7 +12,7 @@ Rover follows the [Semantic Versioning](https://semver.org/) schema: https://sem
 
 * Changes are created in a branch (for committers) or a pull request (for external contributors) against master, or an older major release branch.
 * Changes are reviewed by a committer, with explicit approval noted in the PR comments.
-* The PR is merged by any committer.  Usually with all commits squashed and a concise message.
+* The PR is merged by any committer, **with all commits squashed and a concise message.**
 
 ## Cutting releases:
 
