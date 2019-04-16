@@ -18,6 +18,10 @@ ROVER development follows a [Gitflow](https://www.atlassian.com/git/tutorials/co
 * Changes are reviewed by a committer, with explicit approval noted in the PR comments.
 * The PR is merged by any committer to `develop`, **with all commits squashed and a concise message.**
 
-## Cutting releases:
+## Cutting releases
 
-Once a release stage is agreed upon within the `develop` branch, all commits from `develop` are merged into `master` (without squashing), where the new release is tagged according to the steps on the [Maintainer](Maintainer) page.
+Once a release stage is agreed upon within the `develop` branch:
+
+* Update `rover/VERSION` to the appropriate release version and commit to `develop`
+* Merge all commits from `develop` onto `master` (without squashing)
+* Tag the release on `master` and follow the steps on the [Maintainer](Maintainer) page.
