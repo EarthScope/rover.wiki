@@ -9,16 +9,15 @@
 1. Change to rover23 directory, `cd ../rover23`
 
 1. Rebuild the source distribution by issuing:
-
     ```
     python setup.py sdist
     ```
 
 1. Upload the new distribution to PyPI (you will be asked for the necessary username and password:)
-
     ```
     twine upload dist/*
     ```
+
 ## Test releases
 
 Test releases can be pushed to the test PyPI system and used according to these instructions:
@@ -26,12 +25,11 @@ https://packaging.python.org/guides/using-testpypi/
 
 Uploads become:
 
-    ```
     twine upload --repository-url https://test.pypi.org/legacy/ dist/*
-    ```
+
 
 `pip` usage then becomes:
 
-    ```
+
     pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple rover
-    ```
+
