@@ -19,3 +19,8 @@
     ```
     twine upload dist/*
     ```
+## Test releases
+
+Test releases can be pushed to the test PyPI system and used according to these instructions:
+https://packaging.python.org/guides/using-testpypi/
+
