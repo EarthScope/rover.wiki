@@ -6,8 +6,6 @@ Once a new release has been tagged in the `master` branch, [according to the gui
 
 1. In development environment run `./dev/new-version.sh #.#.#` to build new Python2-3 installable code.
 
-1. If no problems, push changes and tags and update version for master as instructed by script.
-
 1. Change to rover23 directory, `cd ../rover23`
 
 1. Rebuild the source distribution by issuing:
