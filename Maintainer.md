@@ -1,5 +1,7 @@
 # Release procedure & updating the rover package on PyPI
 
+Once a new release has been tagged in the `master` branch, [according to the guidelines](https://github.com/iris-edu/rover/wiki/Development#cutting-releases).
+
 1. Make sure the generated docs are up to date by running `./dev/make-help.docs.sh` script and checking that any changes are committed.
 
 1. In development environment run `./dev/new-version.sh #.#.#` to build new Python2-3 installable code.
