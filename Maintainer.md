@@ -24,3 +24,14 @@
 Test releases can be pushed to the test PyPI system and used according to these instructions:
 https://packaging.python.org/guides/using-testpypi/
 
+Uploads become:
+
+    ```
+    twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+    ```
+
+`pip` usage then becomes:
+
+    ```
+    pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple rover
+    ```
