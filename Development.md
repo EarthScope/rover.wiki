@@ -20,4 +20,4 @@ ROVER development follows a [Gitflow](https://www.atlassian.com/git/tutorials/co
 
 ## Local development and release procedures
 
-See the [development.txt](../development.txt) file in the repo for instructions on setting up a development environment and creating new releases, including an upload to PyPI.
+See the [development.txt](../blob/main/development.txt) file in the repo for instructions on setting up a development environment and creating new releases, including an upload to PyPI.
