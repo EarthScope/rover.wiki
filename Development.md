@@ -18,10 +18,6 @@ ROVER development follows a [Gitflow](https://www.atlassian.com/git/tutorials/co
 * Changes are reviewed by a committer, with explicit approval noted in the PR comments.
 * The PR is merged by any committer to `develop`, **with all commits squashed and a concise message.**
 
-## Cutting releases
+## Local development and release procedures
 
-Once a release stage is agreed upon within the `develop` branch:
-
-* Update `rover/VERSION` to the appropriate release version and commit to `develop`
-* Merge all commits from `develop` onto `main` (without squashing)
-* Tag the release on `main` and follow the steps on the [Maintainer](Maintainer) page.
+See the [development.txt](../development.txt) file in the repo for instructions on setting up a development environment and creating new releases, including an upload to PyPI.
